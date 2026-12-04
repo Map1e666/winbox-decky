@@ -1,0 +1,7 @@
+{
+  "name": "winbox-decky",
+  "version": "1.1.0",
+  "description": "WinBox: One-click Windows game unpacker, Steam shortcut & Proton manager for SteamOS",
+  "type": "module",
+  "license": "MIT"
+}

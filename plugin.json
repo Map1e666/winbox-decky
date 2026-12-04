@@ -1,0 +1,15 @@
+{
+  "name": "WinBox 盖世助手",
+  "author": "Antigravity",
+  "flags": [],
+  "api_version": 2,
+  "publish": {
+    "tags": [
+      "utility",
+      "proton",
+      "windows"
+    ],
+    "description": "Windows 游戏一键导入助手：自动解压 .001/zip 分卷、添加 Steam 快捷方式、配置 Proton 兼容层与运行库",
+    "image": ""
+  }
+}
